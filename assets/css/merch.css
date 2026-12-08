@@ -25,9 +25,8 @@
 #sk-page .merch-info summary{font-family:Ubuntu,sans-serif;font-size:16px;line-height:1.5}
 #sk-page .merch-info details p{font-size:14px;line-height:1.7}
 #sk-page .merch-sizing-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:20px}
-#sk-page .merch-demo{margin-top:20px;padding:16px;border-left:3px solid var(--sk-red-l);background:var(--sk-bg2)}
-#sk-page .merch-demo strong{display:block;color:var(--sk-text)}
-#sk-page .merch-table-wrap{min-width:0}
+#sk-page .merch-table-wrap{min-width:0;overflow-x:auto}
+#sk-page .merch-sizing table{min-width:360px}
 #sk-page table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
 #sk-page caption{text-align:left;font-size:12px;color:var(--sk-mut3);padding-bottom:12px}
 #sk-page th,#sk-page td{padding:12px;border-bottom:1px solid var(--sk-line)}
