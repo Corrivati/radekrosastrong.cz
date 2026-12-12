@@ -20,6 +20,13 @@
     "en": "/en/edukace/",
     "indexable": true
   },
+  "/merch/": {
+    "id": "merch",
+    "source": "merch/index.html",
+    "cs": "/merch/",
+    "en": null,
+    "indexable": true
+  },
   "/gdpr/": {
     "id": "gdpr",
     "source": "gdpr/index.html",

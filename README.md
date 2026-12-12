@@ -83,3 +83,9 @@ Přehled `/blog/` a články v obou jazycích generuje `python3 scripts/build_si
 ## CZ / EN build
 
 Kompletní místní sestavení obou jazyků: `python3 scripts/build_site.py`. Návod k překladům, mapování URL, konceptům článků a kontrole před nasazením: [I18N_GUIDE.md](I18N_GUIDE.md). Generované HTML v `en/` neupravujte ručně. Testy: `python3 -m unittest discover -s tests`.
+
+## Merch
+
+Veřejná produktová stránka je `/merch/` (`merch/index.html`), s galerií v `assets/js/merch.js` a styly v `assets/css/merch.css`. Tlačítko „Koupit triko“ je přímý HTML odkaz na ostrý Stripe Payment Link, bez závislosti na JavaScriptu. Cena je 849 Kč, prodejce není plátce DPH. Doprava po ČR stojí 129 Kč, osobní převzetí v Praze je zdarma po předchozí domluvě.
+
+Velikosti S–XL se vybírají povinně ve Stripe. Objednávky, expedice i dostupnost velikostí se spravují ručně; web nepoužívá skladovou databázi ani automatické štítky dopravce. Při změně ceny nebo dopravy aktualizujte také Stripe. Při vyprodání velikosti upravte nabídku v Payment Linku. Stránka zatím nemá anglický překlad; anglické menu vede na český `/merch/`.

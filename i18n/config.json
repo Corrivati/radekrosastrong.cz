@@ -35,6 +35,13 @@
       "indexable": true
     },
     {
+      "id": "merch",
+      "source": "merch/index.html",
+      "cs": "/merch/",
+      "en": null,
+      "indexable": true
+    },
+    {
       "id": "gdpr",
       "source": "gdpr/index.html",
       "cs": "/gdpr/",

@@ -36,6 +36,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://radekrosastrong.cz/edukace/" />
   </url>
   <url>
+    <loc>https://radekrosastrong.cz/merch/</loc>
+  </url>
+  <url>
     <loc>https://radekrosastrong.cz/gdpr/</loc>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://radekrosastrong.cz/gdpr/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://radekrosastrong.cz/en/gdpr/" />
